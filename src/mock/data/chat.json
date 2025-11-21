@@ -1,0 +1,46 @@
+{
+  "analysis_templates": {
+    "stressed": {
+      "primary_emotion": "stressed",
+      "sentiment_score": -0.62,
+      "risk_level": "moderate", 
+      "confidence": 0.91,
+      "ai_response": "I understand you're feeling stressed. Let's talk about what's overwhelming you."
+    },
+    "depressed": {
+      "primary_emotion": "depressed",
+      "sentiment_score": -0.89,
+      "risk_level": "high",
+      "confidence": 0.94,
+      "ai_response": "I hear that you're feeling really low. You're not alone - I'm here to support you."
+    },
+    "anxious": {
+      "primary_emotion": "anxious", 
+      "sentiment_score": -0.75,
+      "risk_level": "moderate",
+      "confidence": 0.87,
+      "ai_response": "It sounds like you're feeling anxious. Let's work through this together."
+    },
+    "happy": {
+      "primary_emotion": "happy",
+      "sentiment_score": 0.85,
+      "risk_level": "low", 
+      "confidence": 0.92,
+      "ai_response": "That's wonderful to hear! I'm glad you're feeling positive today."
+    }
+  },
+  "chat_history": [
+    {
+      "message_id": "msg_001",
+      "text": "I've been feeling really overwhelmed with studies",
+      "sender": "user",
+      "timestamp": "2024-01-15T10:30:00Z",
+      "analysis": {
+        "primary_emotion": "stressed",
+        "sentiment_score": -0.62,
+        "risk_level": "moderate",
+        "confidence": 0.91
+      }
+    }
+  ]
+}

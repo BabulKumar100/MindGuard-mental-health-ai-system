@@ -1,0 +1,26 @@
+{
+  "students": [
+    {
+      "student_id": "AID-2025-001",
+      "anonymous_id": "STU-7X9B2",
+      "weekly_score": 56,
+      "trend": [60, 58, 56, 54, 52, 56],
+      "last_chat_risk": "moderate",
+      "emotional_state": "stressed",
+      "last_activity": "2024-01-15T14:30:00Z",
+      "survey_completion": 4,
+      "risk_history": ["low", "moderate", "moderate", "high"]
+    },
+    {
+      "student_id": "AID-2025-002", 
+      "anonymous_id": "STU-3Y8C1",
+      "weekly_score": 78,
+      "trend": [75, 76, 78, 77, 79, 78],
+      "last_chat_risk": "low",
+      "emotional_state": "balanced",
+      "last_activity": "2024-01-14T09:15:00Z",
+      "survey_completion": 6,
+      "risk_history": ["low", "low", "low", "low"]
+    }
+  ]
+}

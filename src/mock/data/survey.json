@@ -1,0 +1,51 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "text": "How have you been feeling overall this week?",
+      "type": "scale",
+      "options": ["Excellent", "Good", "Fair", "Poor", "Very Poor"]
+    },
+    {
+      "id": 2, 
+      "text": "How would you rate your sleep quality?",
+      "type": "scale",
+      "options": ["Excellent", "Good", "Fair", "Poor", "Very Poor"]
+    },
+    {
+      "id": 3,
+      "text": "Have you been able to focus on your studies?",
+      "type": "scale", 
+      "options": ["Excellent", "Good", "Fair", "Poor", "Very Poor"]
+    },
+    {
+      "id": 4,
+      "text": "How connected do you feel to others?",
+      "type": "scale",
+      "options": ["Very Connected", "Connected", "Neutral", "Isolated", "Very Isolated"]
+    },
+    {
+      "id": 5,
+      "text": "Have you experienced overwhelming stress?",
+      "type": "scale",
+      "options": ["Never", "Rarely", "Sometimes", "Often", "Always"]
+    }
+  ],
+  "scoring_matrix": {
+    "Excellent": 90,
+    "Good": 75,
+    "Fair": 60, 
+    "Poor": 45,
+    "Very Poor": 30,
+    "Very Connected": 85,
+    "Connected": 70,
+    "Neutral": 55,
+    "Isolated": 40,
+    "Very Isolated": 25,
+    "Never": 90,
+    "Rarely": 70,
+    "Sometimes": 50,
+    "Often": 30,
+    "Always": 10
+  }
+}

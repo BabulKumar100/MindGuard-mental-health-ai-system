@@ -1,0 +1,35 @@
+{
+  "alerts": [
+    {
+      "alert_id": "ALT-2024-001",
+      "student_id": "AID-2025-001",
+      "risk_level": "high",
+      "trigger": "chat_analysis",
+      "timestamp": "2024-01-15T14:35:00Z",
+      "message": "Expressed feelings of hopelessness and isolation",
+      "status": "active",
+      "priority": "urgent",
+      "auto_escalated": true
+    }
+  ],
+  "risk_definitions": {
+    "high": {
+      "threshold": -0.8,
+      "action": "immediate_alert",
+      "color": "#e74c3c",
+      "description": "Requires immediate counselor attention"
+    },
+    "moderate": {
+      "threshold": -0.5, 
+      "action": "monitor_closely",
+      "color": "#f39c12",
+      "description": "Needs regular check-ins"
+    },
+    "low": {
+      "threshold": 0.0,
+      "action": "routine_monitoring", 
+      "color": "#2ecc71",
+      "description": "Normal emotional variation"
+    }
+  }
+}
